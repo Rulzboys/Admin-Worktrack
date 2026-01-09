@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "manifest-woods-456602-v9",
+          "appId": "1:431830790101:android:899b247d006e78a6e6975c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "manifest-woods-456602-v9",
+          "configurations": {
+            "android": "1:431830790101:android:899b247d006e78a6e6975c",
+            "ios": "1:431830790101:ios:9d77787962f13306e6975c",
+            "macos": "1:431830790101:ios:9d77787962f13306e6975c",
+            "web": "1:431830790101:web:3fe24c17d5055321e6975c",
+            "windows": "1:431830790101:web:a1d9faf08e0a6d6de6975c"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
